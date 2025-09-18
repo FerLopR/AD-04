@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=", initial-scale=1.0">
+    <title>Mensaje de Alerta</title>
+     <link rel="stylesheet" href="style.css">
+    <style>
+        /*Clae para cambiar de color*/
+        .rojo{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2 onclick="alert('ES HORA DE UNA HAMBURGUESA'); console.log('Alguien hizo clic en BURGER TOWN')" style="text-align: center;">"VEN A BURGER TOWN"</h2>
+    <br>
+    <br>
+    <br>
+    <hr>
+
+    <h2 id="TitleHamburguesa" style="text-align: center;">¡Una imagen de una HAMBURGUESA!</h2>
+    <div style="text-align: center;"> 
+            <img src="imagenes/bb484003-060a-497a-851d-31c388ee618f.jpg" alt="Imagen">
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <hr>
+    <p onclick="document.getElementById('TitleHamburguesa').classList.add('rojo')"style ="cursor:pointer;">
+        clic aquí: <strong>¡ARROZ!</strong>
+
+    </p>
+</body>
+</html>
